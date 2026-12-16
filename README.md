@@ -22,6 +22,7 @@ Une catégorie peut contenir plusieurs articles. Un article appartient à une se
 
 ![Modèle logique](erd.drawio.png)
 
+
 ## Structure de la base de données
 
 ### Table `categorie`
